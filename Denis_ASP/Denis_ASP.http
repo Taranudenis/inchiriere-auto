@@ -1,0 +1,6 @@
+@Denis_ASP_HostAddress = http://localhost:5177
+
+GET {{Denis_ASP_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
